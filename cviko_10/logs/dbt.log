@@ -1,0 +1,77 @@
+[0m07:54:53.246159 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C75D8AFC80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7619CC530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7611E3770>]}
+
+
+============================== 07:54:53.259163 | 959c8c9f-977c-44b5-99f4-ba145e78db55 ==============================
+[0m07:54:53.259163 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m07:54:53.260167 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\blaho\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt init movielens_dbt', 'log_path': 'logs'}
+[0m07:54:53.262158 [debug] [MainThread]: Tracking: tracking
+[0m07:54:53.312695 [debug] [MainThread]: Starter project path: C:\Users\blaho\miniconda3\envs\week10\Lib\site-packages\dbt\include\starter_project
+[0m07:54:53.340695 [info ] [MainThread]: Setting up your profile.
+[0m07:59:11.805248 [info ] [MainThread]: Profile movielens_dbt written to C:\Users\blaho\.dbt\profiles.yml using target's profile_template.yml and your supplied values.
+[0m07:59:11.811993 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m07:59:11.812993 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m07:59:11.813778 [info ] [MainThread]: python version: 3.12.16
+[0m07:59:11.813778 [info ] [MainThread]: python path: C:\Users\blaho\miniconda3\envs\week10\python.exe
+[0m07:59:11.813778 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m07:59:11.875270 [info ] [MainThread]: Using profiles dir at C:\Users\blaho\.dbt
+[0m07:59:11.891244 [info ] [MainThread]: Using profiles.yml file at C:\Users\blaho\.dbt\profiles.yml
+[0m07:59:11.891244 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\blaho\OneDrive\Desktop\New folder\College\datatech\cviko_10\movielens_dbt\dbt_project.yml
+[0m07:59:11.893143 [info ] [MainThread]: adapter type: postgres
+[0m07:59:11.893143 [info ] [MainThread]: adapter version: 1.11.0
+[0m07:59:12.119558 [info ] [MainThread]: Configuration:
+[0m07:59:12.119558 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m07:59:12.119558 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m07:59:12.119558 [info ] [MainThread]: Required dependencies:
+[0m07:59:12.119558 [debug] [MainThread]: Executing "git --help"
+[0m07:59:12.199436 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m07:59:12.200435 [debug] [MainThread]: STDERR: "b''"
+[0m07:59:12.201431 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m07:59:12.202433 [info ] [MainThread]: Connection:
+[0m07:59:12.202433 [info ] [MainThread]:   host: localhost
+[0m07:59:12.203433 [info ] [MainThread]:   port: 5432
+[0m07:59:12.204433 [info ] [MainThread]:   user: postgres
+[0m07:59:12.205450 [info ] [MainThread]:   database: movielens_dbt
+[0m07:59:12.206437 [info ] [MainThread]:   schema: dbt
+[0m07:59:12.206437 [info ] [MainThread]:   connect_timeout: 10
+[0m07:59:12.207436 [info ] [MainThread]:   role: None
+[0m07:59:12.208378 [info ] [MainThread]:   search_path: None
+[0m07:59:12.209458 [info ] [MainThread]:   keepalives_idle: 0
+[0m07:59:12.210594 [info ] [MainThread]:   sslmode: None
+[0m07:59:12.211659 [info ] [MainThread]:   sslcert: None
+[0m07:59:12.211659 [info ] [MainThread]:   sslkey: None
+[0m07:59:12.212659 [info ] [MainThread]:   sslrootcert: None
+[0m07:59:12.212659 [info ] [MainThread]:   application_name: dbt
+[0m07:59:12.212659 [info ] [MainThread]:   autocommit: False
+[0m07:59:12.212659 [info ] [MainThread]:   retries: 1
+[0m07:59:12.212659 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m07:59:12.808103 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m07:59:13.396089 [debug] [MainThread]: Using postgres connection "debug"
+[0m07:59:13.396089 [debug] [MainThread]: On debug: select 1 as id
+[0m07:59:13.397090 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m07:59:13.494372 [debug] [MainThread]: SQL status: SELECT 1 in 0.096 seconds
+[0m07:59:13.496379 [debug] [MainThread]: On debug: Close
+[0m07:59:13.496379 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m07:59:13.497389 [info ] [MainThread]: [32mAll checks passed![0m
+[0m07:59:13.499389 [info ] [MainThread]: Your new dbt project "movielens_dbt" was created!
+Initialized new project in C:\Users\blaho\OneDrive\Desktop\New folder\College\datatech\cviko_10\movielens_dbt\movielens_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m07:59:13.501386 [debug] [MainThread]: Command `dbt init` succeeded at 07:59:13.500421 after 260.55 seconds
+[0m07:59:13.501386 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m07:59:13.502384 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7618E8FE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C7618EBC20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C76178C2C0>]}
+[0m07:59:13.503383 [debug] [MainThread]: Flushing usage events
+[0m07:59:14.103255 [debug] [MainThread]: An error was encountered while trying to flush usage events
